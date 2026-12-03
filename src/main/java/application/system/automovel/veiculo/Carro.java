@@ -1,6 +1,6 @@
 package application.system.automovel.veiculo;
 
-class Carro extends VeiculoAutoMovel {
+public class Carro extends VeiculoAutoMovel {
     private int     quantidadePortas;
     private int     quantidadeMarchas;
     private int     quantidadePassageiros;

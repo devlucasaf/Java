@@ -1,6 +1,12 @@
 package application.exercicios.cursos.bestminds.application.scoreboard;
 
-import javax.swing.*;
+import javax.swing.JButton;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JOptionPane;
+import javax.swing.JPanel;
+import javax.swing.JTextField;
+import javax.swing.SwingUtilities;
 
 public class ScoreBoard {
 

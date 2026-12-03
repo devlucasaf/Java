@@ -7,7 +7,10 @@ import application.system.automovel.locadora.exception.ClienteNaoHabilitadoExcep
 import application.system.automovel.locadora.exception.DataInvalidaException;
 import application.system.automovel.locadora.exception.LocacaoNaoEncontradaException;
 import application.system.automovel.locadora.exception.VeiculoIndisponivelException;
-import application.system.automovel.locadora.model.*;
+import application.system.automovel.locadora.model.Cliente;
+import application.system.automovel.locadora.model.Locacao;
+import application.system.automovel.locadora.model.Locadora;
+import application.system.automovel.locadora.model.Veiculo;
 
 import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;

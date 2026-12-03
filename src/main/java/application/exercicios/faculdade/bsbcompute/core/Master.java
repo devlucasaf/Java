@@ -1,12 +1,19 @@
 package application.exercicios.faculdade.bsbcompute.core;
 
-import application.exercicios.faculdade.bsbcompute.config.*;
-import application.exercicios.faculdade.bsbcompute.model.*;
+import application.exercicios.faculdade.bsbcompute.config.Config;
+import application.exercicios.faculdade.bsbcompute.config.RequisicaoConfig;
+import application.exercicios.faculdade.bsbcompute.config.ServidorConfig;
+import application.exercicios.faculdade.bsbcompute.model.EventMessage;
+import application.exercicios.faculdade.bsbcompute.model.Request;
+import application.exercicios.faculdade.bsbcompute.model.TaskMessage;
+import application.exercicios.faculdade.bsbcompute.model.WorkerInfo;
 import application.exercicios.faculdade.bsbcompute.scheduler.Scheduler;
 import application.exercicios.faculdade.bsbcompute.worker.Worker;
 
-import java.util.*;
-import java.util.concurrent.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.BlockingQueue;
+import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public class Master {

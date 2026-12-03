@@ -2,7 +2,11 @@ package application.exercicios.faculdade.projeto.view;
 
 import application.exercicios.faculdade.projeto.util.Cores;
 
-import javax.swing.*;
+import javax.swing.JComponent;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+import javax.swing.JTextField;
+
 import java.util.HashMap;
 
 public class FrameInsert extends JPanel {

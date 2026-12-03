@@ -6,16 +6,14 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class SimuladorBanco {
-    static final int    SALDO_INICIAL = 1000;
-    static final int    GANHO_TRABALHO = 200;
-    static final int    MAX_TURNOS = 10;
-
-    static int          saldo = SALDO_INICIAL;
-    static int          turnos = 0;
-
-    static Random       random = new Random();
-    static Scanner      scanner = new Scanner(System.in);
-    static List<String> historico = new ArrayList<>();
+    private static final int    SALDO_INICIAL = 1000;
+    private static final int    GANHO_TRABALHO = 200;
+    private static final int    MAX_TURNOS = 10;
+    private static int          saldo = SALDO_INICIAL;
+    private static int          turnos = 0;
+    private static Random       random = new Random();
+    private static Scanner      scanner = new Scanner(System.in);
+    private static List<String> historico = new ArrayList<>();
 
     public static void main(String[] args) {
         System.out.println("SIMULADOR DE BANCO");

@@ -1,6 +1,14 @@
 package application.estruturas.grafos;
 
-import java.util.*;
+import java.util.Map;
+import java.util.HashMap;
+import java.util.Set;
+import java.util.HashSet;
+import java.util.PriorityQueue;
+import java.util.Comparator;
+import java.util.Collections;
+import java.util.List;
+import java.util.LinkedList;
 
 public class AEstrela {
 

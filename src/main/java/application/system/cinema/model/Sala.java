@@ -9,7 +9,7 @@ public class Sala {
     private static int contadorId = 1;
     private int             id;
     private int             numero;
-    private TipoSala tipo;
+    private TipoSala        tipo;
     private int             capacidade;
     private List<Assento>   assentos;
     private boolean         ativa;

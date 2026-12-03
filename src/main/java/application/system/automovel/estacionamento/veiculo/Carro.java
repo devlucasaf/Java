@@ -3,6 +3,7 @@ package application.system.automovel.estacionamento.veiculo;
 import application.system.automovel.estacionamento.Veiculo;
 
 public class Carro extends Veiculo {
+
     public Carro(String placa) {
         super(placa);
     }

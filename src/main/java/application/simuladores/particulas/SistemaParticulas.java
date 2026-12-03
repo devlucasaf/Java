@@ -3,6 +3,8 @@ package application.simuladores.particulas;
 import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.Timer;
+import javax.swing.SwingUtilities;
+
 import java.awt.Color;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
@@ -91,13 +93,15 @@ public class SistemaParticulas extends JPanel {
                     double vx = (r.nextDouble() - 0.5) * 0.8;
                     double vy = -1 - r.nextDouble();
                     int cinza = 100 + r.nextInt(80);
-                    particulas.add(new Particula(mx, my, vx, vy, 120, new Color(cinza, cinza, cinza, 150), 8));
+                    particulas.add(new Particula(
+                            mx, my, vx, vy, 120, new Color(cinza, cinza, cinza, 150), 8));
                 }
             }
             case "chuva" -> {
                 for (int i = 0; i < 8; i++) {
                     double x = r.nextDouble() * getWidth();
-                    particulas.add(new Particula(x, 0, 0.5, 8 + r.nextDouble() * 4, 120, new Color(150, 200, 255), 2));
+                    particulas.add(new Particula(
+                            x, 0, 0.5, 8 + r.nextDouble() * 4, 120, new Color(150, 200, 255), 2));
                 }
             }
             default -> { }
@@ -110,7 +114,8 @@ public class SistemaParticulas extends JPanel {
             double a = r.nextDouble() * Math.PI * 2;
             double v = 3 + r.nextDouble() * 4;
             Color c = new Color(255, 100 + r.nextInt(155), r.nextInt(80));
-            particulas.add(new Particula(cx, cy, Math.cos(a) * v, Math.sin(a) * v, 50, c, 3 + r.nextDouble() * 3));
+            particulas.add(new Particula(
+                    cx, cy, Math.cos(a) * v, Math.sin(a) * v, 50, c, 3 + r.nextDouble() * 3));
         }
     }
 
@@ -154,7 +159,7 @@ public class SistemaParticulas extends JPanel {
 
     // --- CRIA E EXIBE A JANELA DO SISTEMA DE PARTÍCULAS ---
     public static void main(String[] args) {
-        javax.swing.SwingUtilities.invokeLater(() -> {
+        SwingUtilities.invokeLater(() -> {
             JFrame frame = new JFrame("Sistema de Partículas");
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
             SistemaParticulas sistemaParticulas = new SistemaParticulas();

@@ -1,8 +1,13 @@
 package application.exercicios.faculdade.bsbcompute.worker;
 
-import application.exercicios.faculdade.bsbcompute.model.*;
+import application.exercicios.faculdade.bsbcompute.model.EventMessage;
+import application.exercicios.faculdade.bsbcompute.model.Request;
+import application.exercicios.faculdade.bsbcompute.model.TaskMessage;
 
-import java.util.concurrent.*;
+import java.util.concurrent.BlockingQueue;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public class Worker implements Runnable {
@@ -12,14 +17,11 @@ public class Worker implements Runnable {
     private final BlockingQueue<TaskMessage>    inQueue;
     private final BlockingQueue<EventMessage>   outQueue;
     private final AtomicBoolean                 stopFlag;
-
     private final ExecutorService               executor;
     private int                                 activeCount = 0;
 
-    public Worker(int workerId, int capacity,
-                  BlockingQueue<TaskMessage> inQueue,
-                  BlockingQueue<EventMessage> outQueue,
-                  AtomicBoolean stopFlag) {
+    public Worker(int workerId, int capacity, BlockingQueue<TaskMessage> inQueue,
+          BlockingQueue<EventMessage> outQueue, AtomicBoolean stopFlag) {
 
         this.workerId = workerId;
         this.capacity = Math.max(1, capacity);

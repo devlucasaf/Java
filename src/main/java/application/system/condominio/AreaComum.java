@@ -5,13 +5,13 @@ import java.time.LocalTime;
 
 public class AreaComum {
 
-    private final long identificador;
-    private String nome;
-    private int capacidadeMaxima;
-    private BigDecimal valorReserva;
-    private LocalTime horarioAbertura;
-    private LocalTime horarioFechamento;
-    private boolean ativa;
+    private final long  identificador;
+    private String      nome;
+    private int         capacidadeMaxima;
+    private BigDecimal  valorReserva;
+    private LocalTime   horarioAbertura;
+    private LocalTime   horarioFechamento;
+    private boolean     ativa;
 
     public AreaComum(long identificador, String nome, int capacidadeMaxima, BigDecimal valorReserva, LocalTime horarioAbertura, LocalTime horarioFechamento) {
         if (identificador <= 0) {

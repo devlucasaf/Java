@@ -1,9 +1,8 @@
 package application.system.automovel.veiculo;
 
-abstract class VeiculoAutoMovel {
+public abstract class VeiculoAutoMovel {
     private static int  contadorVeiculos = 0;
     private int         numeroVeiculo;
-
     private String      marca;
     private String      modelo;
     private double      preco;

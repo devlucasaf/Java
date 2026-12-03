@@ -7,7 +7,9 @@ import java.util.Random;
 public class Main {
 
     public static void main(String[] args) {
-        List<Integer> refs = new ArrayList<>(List.of(7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1));
+        List<Integer> refs = new ArrayList<>(
+                List.of(7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1)
+        );
         int frames = 3;
 
         System.out.println("=== SIMULADOR DE MEMORIA VIRTUAL ===\n");

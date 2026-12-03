@@ -1,10 +1,10 @@
 package application.estruturas.avl;
 
 public class NoAVL {
-    int     chave;
-    NoAVL   esquerda;
-    NoAVL   direita;
-    int     altura;
+    public int     chave;
+    public NoAVL   esquerda;
+    public NoAVL   direita;
+    public int     altura;
 
     public NoAVL(int chave) {
         this.chave = chave;

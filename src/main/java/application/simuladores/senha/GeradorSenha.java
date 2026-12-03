@@ -1,6 +1,6 @@
 package application.simuladores.senha;
 
-import java.util.*;
+import java.util.Scanner;
 
 public class GeradorSenha {
     public static void main(String[] args) {

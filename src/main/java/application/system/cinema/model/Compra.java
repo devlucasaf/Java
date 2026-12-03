@@ -13,7 +13,7 @@ public class Compra {
     private List<Ingresso>  ingressos;
     private double          valorTotal;
     private LocalDate       dataCompra;
-    private FormaPagamento formaPagamento;
+    private FormaPagamento  formaPagamento;
     private boolean         finalizada;
 
     public Compra(Cliente cliente, FormaPagamento formaPagamento) {

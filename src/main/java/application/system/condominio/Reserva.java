@@ -8,17 +8,17 @@ import java.util.Objects;
 
 public class Reserva {
 
-    private final long identificador;
-    private final AreaComum areaComum;
-    private final Unidade unidade;
-    private final Morador responsavel;
-    private final LocalDate data;
-    private final LocalTime horarioInicio;
-    private final LocalTime horarioFim;
+    private final long          identificador;
+    private final AreaComum     areaComum;
+    private final Unidade       unidade;
+    private final Morador       responsavel;
+    private final LocalDate     data;
+    private final LocalTime     horarioInicio;
+    private final LocalTime     horarioFim;
     private final LocalDateTime dataSolicitacao;
-    private boolean cancelada;
-    private LocalDateTime dataCancelamento;
-    private String motivoCancelamento;
+    private boolean             cancelada;
+    private LocalDateTime       dataCancelamento;
+    private String              motivoCancelamento;
 
     public Reserva(long identificador, AreaComum areaComum, Unidade unidade, Morador responsavel, LocalDate data, LocalTime horarioInicio, LocalTime horarioFim) {
         validarIdentificador(identificador);

@@ -3,13 +3,13 @@ package application.exercicios.faculdade.corridalebre;
 import java.util.Random;
 
 public class Lebre implements Runnable {
-    private final   String          nome;
-    private final   String          corHexadecimal;
-    private final   String          corANSI;
-    private         int             distanciaPercorrida = 0;
-    private         int             totalPulos = 0;
-    private         long            tempoChegada = Long.MAX_VALUE;
-    static final    int             distanciaTotal = 20;
+    private final String    nome;
+    private final String    corHexadecimal;
+    private final String    corANSI;
+    private int             distanciaPercorrida = 0;
+    private int             totalPulos = 0;
+    private long            tempoChegada = Long.MAX_VALUE;
+    public static final int distanciaTotal = 20;
 
     public Lebre(String nome, String corHexadecimal) {
         this.nome = nome;

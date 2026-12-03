@@ -3,8 +3,8 @@ package application.outros.cardapio;
 import application.system.restaurante.ItemCardapio;
 
 public class ItemPedido {
-    final ItemCardapio  item;
-    int                 quantidade;
+    public final ItemCardapio  item;
+    public int                 quantidade;
 
     public ItemPedido(ItemCardapio item, int quantidade) {
         this.item = item;

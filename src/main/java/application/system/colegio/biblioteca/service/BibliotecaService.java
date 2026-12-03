@@ -1,7 +1,11 @@
 package application.system.colegio.biblioteca.service;
 
 import application.system.colegio.biblioteca.enums.StatusEmprestimo;
-import application.system.colegio.biblioteca.model.*;
+import application.system.colegio.biblioteca.model.Emprestimo;
+import application.system.colegio.biblioteca.model.Multa;
+import application.system.colegio.biblioteca.model.Publicacao;
+import application.system.colegio.biblioteca.model.Reserva;
+import application.system.colegio.biblioteca.model.UsuarioBiblioteca;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

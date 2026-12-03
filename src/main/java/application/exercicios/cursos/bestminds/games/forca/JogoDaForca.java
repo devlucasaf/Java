@@ -1,6 +1,11 @@
 package application.exercicios.cursos.bestminds.games.forca;
 
-import java.util.*;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Random;
+import java.util.Scanner;
+import java.util.Set;
 
 public class JogoDaForca {
     private static final Scanner scanner = new Scanner(System.in);

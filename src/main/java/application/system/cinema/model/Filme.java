@@ -10,7 +10,7 @@ public class Filme {
     private int                     id;
     private String                  titulo;
     private String                  diretor;
-    private GeneroFilme genero;
+    private GeneroFilme             genero;
     private int                     duracaoMinutos;
     private ClassificacaoIndicativa classificacao;
     private String                  sinopse;

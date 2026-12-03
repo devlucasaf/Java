@@ -1,6 +1,6 @@
 package application.system.automovel.veiculo;
 
-class Trem extends VeiculoAutoMovel {
+public class Trem extends VeiculoAutoMovel {
     private int     quantidadeVagoes;
     private int     capacidadePorVagao;
     private int     quantidadePassageiros;

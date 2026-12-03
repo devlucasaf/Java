@@ -1,6 +1,6 @@
 package application.system.automovel.veiculo;
 
-class CoresHexadecimaisTerminal {
+public class CoresHexadecimaisTerminal {
     public static final String RESET = "\033[0m";
 
     public static String corHexadecimal(int r, int g, int b) {

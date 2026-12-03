@@ -1,6 +1,8 @@
 package application.exercicios.cursos.bestminds.application.exercicio;
 
-import javax.swing.*;
+import javax.swing.JFrame;
+import javax.swing.JPanel;
+import javax.swing.JButton;
 
 public class ExerciciosBestMinds {
     public static void main(String[] args) {

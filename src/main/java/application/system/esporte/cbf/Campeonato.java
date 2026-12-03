@@ -5,12 +5,12 @@ import java.util.Comparator;
 import java.util.List;
 
 public class Campeonato {
-    private String nome;
-    private int ano;
-    private List<Clube> clubesParticipantes;
-    private List<Partida> partidas;
-    private StatusCampeonato status;
-    private Federacao federacaoOrganizadora;
+    private String              nome;
+    private int                 ano;
+    private List<Clube>         clubesParticipantes;
+    private List<Partida>       partidas;
+    private StatusCampeonato    status;
+    private Federacao           federacaoOrganizadora;
 
     public Campeonato(String nome, int ano, Federacao federacaoOrganizadora) {
         this.nome = nome;

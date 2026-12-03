@@ -1,6 +1,6 @@
 package application.system.automovel.veiculo;
 
-class Onibus extends VeiculoAutoMovel {
+public class Onibus extends VeiculoAutoMovel {
     private int     quantidadePortas;
     private int     quantidadeAssentos;
     private int     capacidadePassageiros;

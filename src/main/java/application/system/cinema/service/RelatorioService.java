@@ -1,7 +1,11 @@
 package application.system.cinema.service;
 
 import application.system.cinema.enums.StatusSessao;
-import application.system.cinema.model.*;
+import application.system.cinema.model.Cinema;
+import application.system.cinema.model.Cliente;
+import application.system.cinema.model.Compra;
+import application.system.cinema.model.Filme;
+import application.system.cinema.model.Sessao;
 
 import java.util.Comparator;
 

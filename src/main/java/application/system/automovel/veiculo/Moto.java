@@ -1,6 +1,6 @@
 package application.system.automovel.veiculo;
 
-class Moto extends VeiculoAutoMovel {
+public class Moto extends VeiculoAutoMovel {
     private int     cilindradas;
     private int     quantidadeMarchas;
     private int     capacidadeTanque;

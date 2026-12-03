@@ -2,8 +2,10 @@ package application.exercicios.faculdade.projeto.view;
 
 import application.exercicios.faculdade.projeto.util.Cores;
 
-import javax.swing.*;
-import java.awt.*;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+
+import java.awt.Font;
 
 public class FrameUpdate extends JPanel {
 

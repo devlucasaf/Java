@@ -6,7 +6,8 @@ import application.exercicios.faculdade.projeto.view.FrameCart;
 import application.exercicios.faculdade.projeto.view.FrameDelete;
 import application.exercicios.faculdade.projeto.view.FrameInsert;
 
-import javax.swing.*;
+import javax.swing.JFrame;
+import javax.swing.JPanel;
 
 public class Main {
 

@@ -8,7 +8,7 @@ public class Ingresso {
     private Sessao          sessao;
     private Assento         assento;
     private Cliente         cliente;
-    private TipoIngresso tipo;
+    private TipoIngresso    tipo;
     private double          precoPago;
     private Compra          compra;
 

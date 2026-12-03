@@ -5,6 +5,7 @@ import application.exercicios.faculdade.pacman.Layout;
 
 import javax.swing.JFrame;
 import javax.swing.SwingUtilities;
+
 import java.awt.Dimension;
 
 public class DisplayGrafico implements Display {

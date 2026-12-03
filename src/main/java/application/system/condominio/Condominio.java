@@ -9,22 +9,22 @@ import java.util.List;
 
 public class Condominio {
 
-    private final String nome;
-    private final String endereco;
-    private final List<Morador> moradores;
-    private final List<Unidade> unidades;
-    private final List<AreaComum> areasComuns;
-    private final List<Reserva> reservas;
-    private final List<Boleto> boletos;
-    private final List<Ocorrencia> ocorrencias;
-    private final List<Multa> multas;
-    private long proximoMorador;
-    private long proximaUnidade;
-    private long proximaArea;
-    private long proximaReserva;
-    private long proximoBoleto;
-    private long proximaOcorrencia;
-    private long proximaMulta;
+    private final String            nome;
+    private final String            endereco;
+    private final List<Morador>     moradores;
+    private final List<Unidade>     unidades;
+    private final List<AreaComum>   areasComuns;
+    private final List<Reserva>     reservas;
+    private final List<Boleto>      boletos;
+    private final List<Ocorrencia>  ocorrencias;
+    private final List<Multa>       multas;
+    private long                    proximoMorador;
+    private long                    proximaUnidade;
+    private long                    proximaArea;
+    private long                    proximaReserva;
+    private long                    proximoBoleto;
+    private long                    proximaOcorrencia;
+    private long                    proximaMulta;
 
     public Condominio(String nome, String endereco) {
         if (nome == null || nome.trim().isEmpty() || endereco == null || endereco.trim().isEmpty()) {

@@ -1,7 +1,10 @@
 package application.system.automovel.locadora.service;
 
 import application.system.automovel.locadora.enums.StatusLocacao;
-import application.system.automovel.locadora.model.*;
+import application.system.automovel.locadora.model.Cliente;
+import application.system.automovel.locadora.model.Locacao;
+import application.system.automovel.locadora.model.Locadora;
+import application.system.automovel.locadora.model.Veiculo;
 
 import java.util.Comparator;
 

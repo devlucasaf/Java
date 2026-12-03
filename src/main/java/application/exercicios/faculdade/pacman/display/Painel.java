@@ -6,6 +6,7 @@ import application.exercicios.faculdade.pacman.Layout;
 import application.exercicios.faculdade.pacman.Posicao;
 
 import javax.swing.JPanel;
+
 import java.awt.Color;
 import java.awt.Font;
 import java.awt.Graphics;

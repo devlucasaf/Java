@@ -1,7 +1,11 @@
 package application.exercicios.faculdade.bsbcompute.scheduler;
 
-import application.exercicios.faculdade.bsbcompute.model.*;
-import java.util.*;
+import application.exercicios.faculdade.bsbcompute.model.Request;
+import application.exercicios.faculdade.bsbcompute.model.WorkerInfo;
+
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
 
 public class Scheduler {
 

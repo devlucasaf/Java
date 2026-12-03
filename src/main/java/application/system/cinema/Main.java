@@ -1,7 +1,18 @@
 package application.system.cinema;
 
-import application.system.cinema.enums.*;
-import application.system.cinema.model.*;
+import application.system.cinema.enums.ClassificacaoIndicativa;
+import application.system.cinema.enums.FormaPagamento;
+import application.system.cinema.enums.GeneroFilme;
+import application.system.cinema.enums.TipoIngresso;
+import application.system.cinema.enums.TipoSala;
+import application.system.cinema.model.Cinema;
+import application.system.cinema.model.Cliente;
+import application.system.cinema.model.Compra;
+import application.system.cinema.model.Filme;
+import application.system.cinema.model.Funcionario;
+import application.system.cinema.model.Pessoa;
+import application.system.cinema.model.Sala;
+import application.system.cinema.model.Sessao;
 import application.system.cinema.service.CinemaService;
 import application.system.cinema.service.RelatorioService;
 

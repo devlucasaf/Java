@@ -1,9 +1,11 @@
 package application.exercicios.faculdade.bsbcompute;
 
-import application.exercicios.faculdade.bsbcompute.config.*;
+import application.exercicios.faculdade.bsbcompute.config.Config;
+import application.exercicios.faculdade.bsbcompute.config.RequisicaoConfig;
+import application.exercicios.faculdade.bsbcompute.config.ServidorConfig;
 import application.exercicios.faculdade.bsbcompute.core.Master;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class Main {
 

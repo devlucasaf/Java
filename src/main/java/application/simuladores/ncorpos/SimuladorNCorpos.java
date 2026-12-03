@@ -3,6 +3,7 @@ package application.simuladores.ncorpos;
 import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.Timer;
+
 import java.awt.Color;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
@@ -36,7 +37,10 @@ public class SimuladorNCorpos extends JPanel {
             double vx = -v * Math.sin(angulo);
             double vy = v * Math.cos(angulo);
 
-            Color cor = new Color(random.nextInt(200) + 55, random.nextInt(200) + 55, random.nextInt(200) + 55);
+            Color cor = new Color(
+                    random.nextInt(200) + 55,
+                    random.nextInt(200) + 55,
+                    random.nextInt(200) + 55);
             corpos.add(new Corpo(x, y, vx, vy, 5 + random.nextDouble() * 20, 3, cor));
         }
 
@@ -87,7 +91,12 @@ public class SimuladorNCorpos extends JPanel {
 
         for (Corpo c : corpos) {
             g2.setColor(c.cor);
-            g2.fillOval((int) (c.x - c.raio), (int) (c.y - c.raio), (int) (c.raio * 2), (int) (c.raio * 2));
+            g2.fillOval(
+                    (int) (c.x - c.raio),
+                    (int) (c.y - c.raio),
+                    (int) (c.raio * 2),
+                    (int) (c.raio * 2)
+            );
         }
     }
 

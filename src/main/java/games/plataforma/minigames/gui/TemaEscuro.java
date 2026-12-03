@@ -1,8 +1,10 @@
 package games.plataforma.minigames.gui;
 
-import javax.swing.*;
+import java.awt.Color;
+
+import javax.swing.JComponent;
+import javax.swing.UIManager;
 import javax.swing.plaf.ColorUIResource;
-import java.awt.*;
 
 public class TemaEscuro {
     public static void aplicar() {

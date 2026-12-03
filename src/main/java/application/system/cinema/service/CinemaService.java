@@ -3,7 +3,15 @@ package application.system.cinema.service;
 import application.system.cinema.enums.FormaPagamento;
 import application.system.cinema.enums.StatusSessao;
 import application.system.cinema.enums.TipoIngresso;
-import application.system.cinema.model.*;
+import application.system.cinema.model.Assento;
+import application.system.cinema.model.Cinema;
+import application.system.cinema.model.Cliente;
+import application.system.cinema.model.Compra;
+import application.system.cinema.model.Filme;
+import application.system.cinema.model.Funcionario;
+import application.system.cinema.model.Ingresso;
+import application.system.cinema.model.Sala;
+import application.system.cinema.model.Sessao;
 
 public class CinemaService {
     private final Cinema cinema;

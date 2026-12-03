@@ -1,6 +1,6 @@
 package application.simuladores.ncorpos;
 
-import java.awt.*;
+import java.awt.Color;
 
 public class Corpo {
 
@@ -12,7 +12,7 @@ public class Corpo {
     public double   raio;
     public Color    cor;
 
-    public Corpo(double x, double y, double vx, double vy, double massa, double raio, java.awt.Color cor) {
+    public Corpo(double x, double y, double vx, double vy, double massa, double raio, Color cor) {
         this.x = x;
         this.y = y;
         this.vx = vx;

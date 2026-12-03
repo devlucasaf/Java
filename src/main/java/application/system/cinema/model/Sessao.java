@@ -16,7 +16,7 @@ public class Sessao {
     private Sala            sala;
     private LocalDateTime   horario;
     private double          precoBase;
-    private StatusSessao status;
+    private StatusSessao    status;
     private List<Ingresso>  ingressosVendidos;
 
     public Sessao(Filme filme, Sala sala, LocalDateTime horario, double precoBase) {

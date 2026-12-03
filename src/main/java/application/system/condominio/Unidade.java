@@ -7,12 +7,12 @@ import java.util.Objects;
 
 public class Unidade {
 
-    private final long identificador;
-    private final String bloco;
-    private final String numero;
+    private final long          identificador;
+    private final String        bloco;
+    private final String        numero;
     private final List<Morador> moradores;
-    private int quantidadeVagas;
-    private boolean ocupada;
+    private int                 quantidadeVagas;
+    private boolean             ocupada;
 
     public Unidade(long identificador, String bloco, String numero, int quantidadeVagas) {
         validarIdentificador(identificador);
