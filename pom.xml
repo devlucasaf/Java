@@ -91,7 +91,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                    <mainClass>application.utilitarios.snippet.PrincipalSnippetManager</mainClass>
+                    <mainClass>application.utils.snippet.PrincipalSnippetManager</mainClass>
                 </configuration>
             </plugin>
         </plugins>

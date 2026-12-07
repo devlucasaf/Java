@@ -96,10 +96,12 @@ public class SimuladorFilaMD1 {
         double tempoTotalSimulado = finsAtendimento.get(finsAtendimento.size() - 1);
 
         ResultadoSimulacao resultado = new ResultadoSimulacao();
+
         resultado.clientesAtendidos = totalClientes;
         resultado.tempoMedioEspera = somaEsperas / totalClientes;
         resultado.tempoMedioNoSistema = somaTemposNoSistema / totalClientes;
         resultado.tamanhoMedioFila = areaFila / instanteAnterior;
+
         return resultado;
     }
 

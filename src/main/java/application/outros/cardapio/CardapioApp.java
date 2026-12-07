@@ -1,14 +1,14 @@
 package application.outros.cardapio;
 
-import application.system.restaurante.Acompanhamento;
-import application.system.restaurante.Bebida;
-import application.system.restaurante.Cardapio;
-import application.system.restaurante.CategoriaItem;
-import application.system.restaurante.Entrada;
-import application.system.restaurante.ItemCardapio;
-import application.system.restaurante.Prato;
-import application.system.restaurante.Sobremesa;
-import application.system.restaurante.TamanhoPorcao;
+import application.sistemas.restaurante.Acompanhamento;
+import application.sistemas.restaurante.Bebida;
+import application.sistemas.restaurante.Cardapio;
+import application.sistemas.restaurante.CategoriaItem;
+import application.sistemas.restaurante.Entrada;
+import application.sistemas.restaurante.ItemCardapio;
+import application.sistemas.restaurante.Prato;
+import application.sistemas.restaurante.Sobremesa;
+import application.sistemas.restaurante.TamanhoPorcao;
 
 import javafx.application.Application;
 import javafx.beans.property.SimpleDoubleProperty;

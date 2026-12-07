@@ -1,6 +1,6 @@
 package application.outros.cardapio;
 
-import application.system.restaurante.ItemCardapio;
+import application.sistemas.restaurante.ItemCardapio;
 
 public class ItemPedido {
     public final ItemCardapio  item;

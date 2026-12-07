@@ -42,18 +42,18 @@ src/main/java
 </div>
 
 - **Utilitários**
-    - `application.utilitarios.snippet.PrincipalSnippetManager`
-    - `application.utilitarios.markdown.PrincipalMarkdownEditor`
-    - `application.utilitarios.mockapi.PrincipalMockApi`
+    - `application.utils.snippet.PrincipalSnippetManager`
+    - `application.utils.markdown.PrincipalMarkdownEditor`
+    - `application.utils.mockapi.PrincipalMockApi`
 - **Games / Strategy**
-    - `games.strategy.territorios.PrincipalConquistaTerritorios`
-    - `games.strategy.reidacolina.PrincipalReiDaColina`
-    - `games.strategy.suprimento.PrincipalLinhaSuprimento`
-    - `games.strategy.cercoaocastelo.PrincipalCercoAoCastelo`
-    - `games.strategy.comandantenaval.PrincipalComandanteNaval`
-    - `games.strategy.colonizacao.PrincipalColonizacaoEspacial`
-    - `games.strategy.infiltracao.PrincipalTaticaInfiltracao`
-    - `games.strategy.fronteira.PrincipalControleFronteira`
+    - `games.estrategia.territorios.PrincipalConquistaTerritorios`
+    - `games.estrategia.reidacolina.PrincipalReiDaColina`
+    - `games.estrategia.suprimento.PrincipalLinhaSuprimento`
+    - `games.estrategia.cercoaocastelo.PrincipalCercoAoCastelo`
+    - `games.estrategia.comandantenaval.PrincipalComandanteNaval`
+    - `games.estrategia.colonizacao.PrincipalColonizacaoEspacial`
+    - `games.estrategia.infiltracao.PrincipalTaticaInfiltracao`
+    - `games.estrategia.fronteira.PrincipalControleFronteira`
 - **Math / Numérico**
     - `math.numerico.raizes.PrincipalRaizes`
     - `math.numerico.integracao.PrincipalIntegracao`

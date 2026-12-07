@@ -83,10 +83,10 @@ public class AngryBirds extends JPanel {
         if (passaro.ativo) {
             Iterator<Bloco> it = blocos.iterator();
             while (it.hasNext()) {
-                Bloco b = it.next();
+                Bloco bloco = it.next();
                 double px = passaro.x, py = passaro.y;
-                if (px + passaro.raio > b.x && px - passaro.raio < b.x + b.largura
-                        && py + passaro.raio > b.y && py - passaro.raio < b.y + b.altura) {
+                if (px + passaro.raio > bloco.x && px - passaro.raio < bloco.x + bloco.largura
+                        && py + passaro.raio > bloco.y && py - passaro.raio < bloco.y + bloco.altura) {
                     it.remove();
                     pontos += 100;
                     passaro.vy *= 0.5;
@@ -143,6 +143,7 @@ public class AngryBirds extends JPanel {
     public static void main(String[] args) {
         javax.swing.SwingUtilities.invokeLater(() -> {
             JFrame frame = new JFrame("Angry Birds clone");
+
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
             frame.add(new AngryBirds());
             frame.pack();
