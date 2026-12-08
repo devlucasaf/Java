@@ -4,7 +4,7 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
 public record Fatura(Reserva reserva, double diarias, double consumos, double taxaServico,
-                     Pagamento pagamento, LocalDateTime emissao) {
+         Pagamento pagamento, LocalDateTime emissao) {
 
     public static final double TAXA_SERVICO = 0.10;
 
@@ -29,9 +29,9 @@ public record Fatura(Reserva reserva, double diarias, double consumos, double ta
     }
 
     public void imprimir() {
-        System.out.println("\n========================================");
+        System.out.println("\n+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+");
         System.out.printf("   FATURA - RESERVA #%d%n", reserva.getId());
-        System.out.println("========================================");
+        System.out.println("+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+");
         System.out.println("Hóspede: " + reserva.getHospede().getNome() + " (CPF " + reserva.getHospede().getCpf() + ")");
         System.out.printf("Quarto %d - %s%n", reserva.getQuarto().getNumero(), reserva.getQuarto().getTipo().getDescricao());
         System.out.printf("%-38s R$ %10.2f%n", String.format("Diárias (%d x R$ %.2f):",

@@ -1,4 +1,4 @@
-package application.exercicios.faculdade.corridalebre;
+package application.exercicios.faculdade.paradigmas.corridalebre;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -17,7 +17,7 @@ public class Main {
     private static final int NUM_LEBRES = 5;
 
     public static void main(String[] args) {
-        List<Lebre>  lebres = new ArrayList<>();
+        List<Lebre> lebres = new ArrayList<>();
         List<Thread> threads = new ArrayList<>();
 
         System.out.println("=== CORRIDA DAS LEBRES (Distância: 20m) ===");

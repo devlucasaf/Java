@@ -1,4 +1,4 @@
-package application.exercicios.faculdade.noticia;
+package application.exercicios.faculdade.paradigmas.noticia;
 
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;

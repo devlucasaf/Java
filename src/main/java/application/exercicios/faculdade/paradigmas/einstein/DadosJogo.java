@@ -1,4 +1,4 @@
-package application.exercicios.faculdade.einstein;
+package application.exercicios.faculdade.paradigmas.einstein;
 
 public class DadosJogo {
     public static final String[] NACIONALIDADES = {
@@ -42,16 +42,11 @@ public class DadosJogo {
     };
 
     public static final String[][] SOLUCAO = {
-            // Nacionalidade
-            {"Norueguês", "Dinamarquês", "Inglês", "Alemão", "Sueco"},
-            // Cor
-            {"Amarela", "Azul", "Vermelha", "Verde", "Branca"},
-            // Bebida
-            {"Água", "Chá", "Leite", "Café", "Cerveja"},
-            // Cigarro
-            {"Dunhill", "Blends", "Pall Mall", "Prince", "Blue Master"},
-            // Animal
-            {"Gatos", "Cavalos", "Pássaros", "Peixe", "Cachorros"}
+            {"Norueguês", "Dinamarquês", "Inglês", "Alemão", "Sueco"}, // Nacionalidade
+            {"Amarela", "Azul", "Vermelha", "Verde", "Branca"}, // Cor
+            {"Água", "Chá", "Leite", "Café", "Cerveja"}, // Bebida
+            {"Dunhill", "Blends", "Pall Mall", "Prince", "Blue Master"}, // Cigarro
+            {"Gatos", "Cavalos", "Pássaros", "Peixe", "Cachorros"} // Animal
     };
 
     public static String[] valoresDe(Categoria cat) {

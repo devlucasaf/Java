@@ -31,9 +31,9 @@ public class Master {
             WorkerInfo w = new WorkerInfo(s.id, s.capacidade, q);
             workers.add(w);
 
-            Thread t = new Thread(new Worker(s.id, s.capacidade, q, outQueue, stop));
-            threads.add(t);
-            t.start();
+            Thread thread = new Thread(new Worker(s.id, s.capacidade, q, outQueue, stop));
+            threads.add(thread);
+            thread.start();
         }
 
         List<Request> pending = new ArrayList<>();
@@ -45,17 +45,17 @@ public class Master {
 
         while (!pending.isEmpty()) {
 
-            WorkerInfo w = Scheduler.chooseBestWorker(workers);
-            if (w == null) {
+            WorkerInfo worker = Scheduler.chooseBestWorker(workers);
+            if (worker == null) {
                 continue;
             }
 
-            Request r = Scheduler.pickNext(pending, policy, 0);
-            pending.remove(r);
+            Request request = Scheduler.pickNext(pending, policy, 0);
+            pending.remove(request);
 
-            System.out.println("Requisição " + r.id + " atribuída ao Servidor " + w.id);
+            System.out.println("Requisição " + request.id + " atribuída ao Servidor " + worker.id);
 
-            w.taskQueue.offer(new TaskMessage(r, start));
+            worker.taskQueue.offer(new TaskMessage(request, start));
         }
 
         stop.set(true);

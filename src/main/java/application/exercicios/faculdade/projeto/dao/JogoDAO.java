@@ -69,7 +69,6 @@ public class JogoDAO {
         String sql = "SELECT * FROM tb_jogos WHERE id_jogo = ?";
 
         try (PreparedStatement stmt = conexao.prepareStatement(sql)) {
-
             stmt.setInt(1, id);
             ResultSet rs = stmt.executeQuery();
 
@@ -117,6 +116,7 @@ public class JogoDAO {
 
     private Jogo montarJogo(ResultSet rs) throws SQLException {
         Jogo jogo = new Jogo();
+
         jogo.setId(rs.getInt("id_jogo"));
         jogo.setNome(rs.getString("nome"));
         jogo.setPreco(rs.getDouble("preco"));
@@ -125,6 +125,7 @@ public class JogoDAO {
         jogo.setDataLancamento(rs.getString("data_lanc"));
         jogo.setPlataformas(rs.getString("plataformas"));
         jogo.setGenero(rs.getString("genero"));
+
         return jogo;
     }
 }

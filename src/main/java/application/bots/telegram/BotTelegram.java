@@ -4,9 +4,7 @@ import java.net.URI;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
-
 import java.time.Duration;
-
 import java.util.HashMap;
 import java.util.Map;
 import java.util.regex.Matcher;
@@ -20,19 +18,21 @@ public class BotTelegram {
 
     public BotTelegram(String token) {
         this.token = token;
-        this.http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10)).build();
+        this.http = HttpClient.newBuilder()
+                .connectTimeout(Duration.ofSeconds(10))
+                .build();
     }
 
-    // --- REGISTRA UM NOVO COMANDO E ASSOCIA ESSE COMANDO A UMA AÇÃO. ---
+    // --- REGISTRA UM NOVO COMANDO E ASSOCIA ESSE COMANDO A UMA AÇÃO ---
     public void registrarComando(String comando, ManipuladorComando handler) {
         comandos.put(comando.startsWith("/") ? comando : "/" + comando, handler);
     }
 
-    // --- MANTÉM O BOT EM EXECUÇÃO, VERIFICANDO CONTINUAMENTE SE EXISTEM NOVAS MENSAGENS. ---
+    // --- MANTÉM O BOT EM EXECUÇÃO, VERIFICANDO CONTINUAMENTE SE EXISTEM NOVAS MENSAGENS ---
     public void executar() {
         System.out.println("Bot Telegram iniciado. Aguardando updates...");
 
-        // --- CRIA UM LAÇO INFINITO PARA MANTER O BOT FUNCIONANDO. ---
+        // --- CRIA UM LAÇO INFINITO PARA MANTER O BOT FUNCIONANDO ---
         while (true) {
             try {
                 processarUpdates();
@@ -46,10 +46,10 @@ public class BotTelegram {
         }
     }
 
-    // --- CONSULTA A API DO TELEGRAM E PROCESSA AS ATUALIZAÇÕES RECEBIDAS. ---
+    // --- CONSULTA A API DO TELEGRAM E PROCESSA AS ATUALIZAÇÕES RECEBIDAS ---
     private void processarUpdates() throws Exception {
         String url = "https://api.telegram.org/bot" + token + "/getUpdates?offset=" + (ultimoUpdateId + 1) + "&timeout=30";
-        HttpResponse<String> response = http.send(HttpRequest.newBuilder(URI.create(url)).GET().build(),HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = http.send(HttpRequest.newBuilder(URI.create(url)).GET().build(), HttpResponse.BodyHandlers.ofString());
 
         Matcher mUpdate = Pattern.compile("\"update_id\":(\\d+)").matcher(response.body());
         Matcher mMensagem = Pattern.compile("\"chat\":\\{\"id\":(-?\\d+).*?\"text\":\"([^\"]*)\"").matcher(response.body());

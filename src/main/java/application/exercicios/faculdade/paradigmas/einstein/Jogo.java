@@ -1,4 +1,4 @@
-package application.exercicios.faculdade.einstein;
+package application.exercicios.faculdade.paradigmas.einstein;
 
 import java.util.Scanner;
 

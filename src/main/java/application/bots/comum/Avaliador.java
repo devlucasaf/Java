@@ -5,11 +5,11 @@ public class Avaliador {
     private final String    s;
     private int             pos;
 
-    Avaliador(String s) {
+    public Avaliador(String s) {
         this.s = s.replace(" ", "").replace(',', '.');
     }
 
-    double avaliar() {
+    public double avaliar() {
         double v = soma();
         if (pos < s.length()) {
             throw new IllegalArgumentException("expressao invalida");

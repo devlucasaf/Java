@@ -1,4 +1,4 @@
-package application.exercicios.faculdade.corridalebre;
+package application.exercicios.faculdade.paradigmas.corridalebre;
 
 import java.util.Random;
 

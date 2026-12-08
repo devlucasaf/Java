@@ -15,17 +15,6 @@ public class SkipList<T extends Comparable<T>> implements Iterable<T> {
     private int          nivel;
     private int          tamanho;
 
-    private static final class No<T> {
-        final T       valor;
-        final No<T>[] proximos;
-
-        @SuppressWarnings({"unchecked", "rawtypes"})
-        No(T valor, int niveis) {
-            this.valor = valor;
-            this.proximos = (No<T>[]) new No[niveis];
-        }
-    }
-
     public SkipList() {
         this(new Random());
     }
@@ -53,8 +42,8 @@ public class SkipList<T extends Comparable<T>> implements Iterable<T> {
             return false;
         }
 
-        No<T> n = predecessor(valor, null).proximos[0];
-        return n != null && n.valor.compareTo(valor) == 0;
+        No<T> no = predecessor(valor, null).proximos[0];
+        return no != null && no.valor.compareTo(valor) == 0;
     }
 
     public boolean inserir(T valor) {
@@ -98,6 +87,7 @@ public class SkipList<T extends Comparable<T>> implements Iterable<T> {
         for (int i = 0; i < alvo.proximos.length; i++) {
             atualizar[i].proximos[i] = alvo.proximos[i];
         }
+
         while (nivel > 1 && cabeca.proximos[nivel - 1] == null) {
             nivel--;
         }
@@ -131,6 +121,7 @@ public class SkipList<T extends Comparable<T>> implements Iterable<T> {
         if (a == null || b == null) {
             throw new IllegalArgumentException("Limites do intervalo não podem ser nulos");
         }
+
         if (a.compareTo(b) > 0) {
             throw new IllegalArgumentException("Início do intervalo maior que o fim");
         }
@@ -184,6 +175,7 @@ public class SkipList<T extends Comparable<T>> implements Iterable<T> {
                 } else {
                     sb.append((noNivel != null ? "-" : " ").repeat(texto.length()));
                 }
+
                 if (base.proximos[0] != null) {
                     sb.append(noNivel != null ? "--" : "  ");
                 }
@@ -198,6 +190,7 @@ public class SkipList<T extends Comparable<T>> implements Iterable<T> {
             while (n.proximos[i] != null && n.proximos[i].valor.compareTo(valor) < 0) {
                 n = n.proximos[i];
             }
+
             if (atualizar != null) {
                 atualizar[i] = n;
             }

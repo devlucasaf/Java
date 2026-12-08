@@ -178,6 +178,7 @@ public class PainelTetris extends JPanel implements ActionListener {
             "P     pausar",
             "R     reiniciar"
         };
+
         for (int i = 0; i < controles.length; i++) {
             g2.drawString(controles[i], x + 12, ajudaY + 50 + i * 24);
         }
@@ -218,8 +219,7 @@ public class PainelTetris extends JPanel implements ActionListener {
         g2.drawString(titulo, x + 12, y + 22);
     }
 
-    private void desenharMiniatura(Graphics2D g2, Tetromino tipo, int x, int y, int largura, int altura,
-                                   boolean esmaecida) {
+    private void desenharMiniatura(Graphics2D g2, Tetromino tipo, int x, int y, int largura, int altura, boolean esmaecida) {
         int tamanho = 20;
         int[][] celulas = tipo.getCelulas(0);
         int minX = Integer.MAX_VALUE;
@@ -239,7 +239,9 @@ public class PainelTetris extends JPanel implements ActionListener {
         int inicioY = y + (altura - alturaPeca) / 2;
         Color cor = esmaecida ? Color.GRAY : tipo.getCor();
         for (int[] celula : celulas) {
-            desenharBloco(g2, inicioX + (celula[0] - minX) * tamanho, inicioY + (celula[1] - minY) * tamanho,
+            desenharBloco(g2,
+                    inicioX + (celula[0] - minX) * tamanho,
+                    inicioY + (celula[1] - minY) * tamanho,
                     tamanho, cor);
         }
     }

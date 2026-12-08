@@ -3,15 +3,10 @@ package application.estruturas.heap;
 import java.util.Comparator;
 
 public class FilaPrioridade {
-
-    public record Tarefa(String nome, int prioridade, long ordem) {
-    }
-
     private final HeapBinario<Tarefa> heap;
     private long                      contador;
 
     public FilaPrioridade() {
-        // maior prioridade primeiro; empate resolvido pela ordem de chegada (FIFO)
         this.heap = new HeapBinario<>(Comparator.comparingInt(Tarefa::prioridade).reversed()
                 .thenComparingLong(Tarefa::ordem));
     }

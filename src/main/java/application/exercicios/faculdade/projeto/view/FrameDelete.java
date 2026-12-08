@@ -20,10 +20,10 @@ public class FrameDelete extends JPanel {
     private void criarComponentes() {
 
         JLabel titulo = new JLabel("Tela de Exclusão");
+
         titulo.setBounds(500, 50, 300, 30);
         titulo.setForeground(Cores.TEXTO);
         titulo.setFont(new Font("Segoe UI", Font.BOLD, 22));
-
         add(titulo);
     }
 }

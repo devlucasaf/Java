@@ -9,12 +9,8 @@ public final class Polinomio {
     private static final double TOLERANCIA_IGUALDADE = 1e-9;
 
     public static final Polinomio ZERO = new Polinomio(new double[] {0});
-    public static final Polinomio UM   = new Polinomio(new double[] {1});
+    public static final Polinomio UM = new Polinomio(new double[] {1});
 
-    public record ResultadoDivisao(Polinomio quociente, Polinomio resto) {
-    }
-
-    // coeficientes[i] multiplica x^i
     private final double[] coeficientes;
 
     private Polinomio(double[] coeficientes) {
@@ -335,13 +331,16 @@ public final class Polinomio {
             if (Math.abs(im[i]) > Math.sqrt(tolerancia) * (1 + Math.abs(re[i]))) {
                 continue;
             }
+
             double x = polirComNewton(re[i], derivada);
             if (Math.abs(x - Math.rint(x)) < 1e-9) {
                 x = Math.rint(x);
             }
+
             if (Math.abs(avaliar(x)) > Math.sqrt(tolerancia) * escala() * Math.max(1, Math.pow(Math.abs(x), n))) {
                 continue;
             }
+
             boolean repetida = false;
             for (double r : reais) {
                 if (Math.abs(r - x) < Math.sqrt(tolerancia) * (1 + Math.abs(x))) {
@@ -349,6 +348,7 @@ public final class Polinomio {
                     break;
                 }
             }
+
             if (!repetida) {
                 reais.add(x == 0 ? 0.0 : x);
             }
@@ -363,6 +363,7 @@ public final class Polinomio {
             if (d == 0) {
                 break;
             }
+
             double passo = avaliar(x) / d;
             x -= passo;
             if (Math.abs(passo) < 1e-15 * (1 + Math.abs(x))) {
@@ -406,6 +407,7 @@ public final class Polinomio {
         if (this == o) {
             return true;
         }
+
         if (!(o instanceof Polinomio outro)) {
             return false;
         }
@@ -436,13 +438,16 @@ public final class Polinomio {
             } else {
                 sb.append(c < 0 ? " - " : " + ");
             }
+
             double abs = Math.abs(c);
             if (i == 0 || Math.abs(abs - 1) > EPSILON) {
                 sb.append(formatar(abs));
             }
+
             if (i >= 1) {
                 sb.append('x');
             }
+
             if (i >= 2) {
                 sb.append('^').append(i);
             }

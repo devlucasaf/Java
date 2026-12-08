@@ -113,7 +113,11 @@ public class ArvoreAVL {
             no.direita = remover(no.direita, chave);
         } else {
             if (no.esquerda == null || no.direita == null) {
-                no = (no.esquerda != null) ? no.esquerda : no.direita;
+                if (no.esquerda != null) {
+                    no = no.esquerda;
+                } else {
+                    no = no.direita;
+                }
             } else {
                 NoAVL sucessor = menorNo(no.direita);
                 no.chave = sucessor.chave;

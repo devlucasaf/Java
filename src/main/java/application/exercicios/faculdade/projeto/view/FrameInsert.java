@@ -26,15 +26,17 @@ public class FrameInsert extends JPanel {
     private void criarCampos() {
 
         JLabel labelNome = new JLabel("Nome");
+
         labelNome.setBounds(150, 100, 200, 30);
         labelNome.setForeground(Cores.TEXTO);
         add(labelNome);
 
-        JTextField campoNome = new JTextField();
-        campoNome.setBounds(150, 140, 200, 30);
-        add(campoNome);
+        JTextField txtCampoNome = new JTextField();
 
-        widgets.put("nome", campoNome);
+        txtCampoNome.setBounds(150, 140, 200, 30);
+        add(txtCampoNome);
+
+        widgets.put("nome", txtCampoNome);
     }
 
     public void mostrarCamposJogo() {

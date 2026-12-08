@@ -55,8 +55,6 @@ public class BotWhatsApp {
         System.out.println("Exponha com HTTPS (ex.: ngrok http " + porta + ") e cadastre a URL no painel da Meta.");
     }
 
-    // --------------------------------------------------------------- webhook
-
     private void tratar(HttpExchange ex) throws IOException {
         try {
             if (ex.getRequestMethod().equals("GET")) {
@@ -71,7 +69,6 @@ public class BotWhatsApp {
         }
     }
 
-    /** Handshake de verificação do webhook (hub.mode / hub.verify_token / hub.challenge). */
     private void verificar(HttpExchange ex) throws IOException {
         Map<String, String> q = parametros(ex.getRequestURI().getRawQuery());
         boolean ok = "subscribe".equals(q.get("hub.mode"))
@@ -129,8 +126,6 @@ public class BotWhatsApp {
         enviar(numero, resposta != null ? resposta : "Nao entendi. Digite 'ajuda' para ver os comandos.");
     }
 
-    // ------------------------------------------------------------------ envio
-
     public void enviar(String para, String texto) {
         JsonObject corpo = new JsonObject();
 
@@ -154,8 +149,6 @@ public class BotWhatsApp {
             }
         });
     }
-
-    // ---------------------------------------------------------------- auxiliares
 
     private boolean assinaturaValida(byte[] corpo, String cabecalho) {
         if (cabecalho == null || !cabecalho.startsWith("sha256=")) {

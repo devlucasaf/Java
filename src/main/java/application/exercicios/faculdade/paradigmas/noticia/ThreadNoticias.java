@@ -1,4 +1,4 @@
-package application.exercicios.faculdade.noticia;
+package application.exercicios.faculdade.paradigmas.noticia;
 
 public class ThreadNoticias implements Runnable {
     @Override

@@ -1,7 +1,6 @@
 package application.exercicios.faculdade.projeto.model;
 
 public class Jogo {
-
     private int     id;
     private String  nome;
     private double  preco;
@@ -14,16 +13,14 @@ public class Jogo {
     public Jogo() {
     }
 
-    public Jogo(String nome, double preco, String dataLancamento,
-                int faixaEtaria, String desenvolvedor,
-                String plataformas, String genero) {
-        this.nome           = nome;
-        this.preco          = preco;
+    public Jogo(String nome, double preco, String dataLancamento, int faixaEtaria, String desenvolvedor, String plataformas, String genero) {
+        this.nome = nome;
+        this.preco = preco;
         this.dataLancamento = dataLancamento;
-        this.faixaEtaria    = faixaEtaria;
-        this.desenvolvedor  = desenvolvedor;
-        this.plataformas    = plataformas;
-        this.genero         = genero;
+        this.faixaEtaria = faixaEtaria;
+        this.desenvolvedor = desenvolvedor;
+        this.plataformas = plataformas;
+        this.genero = genero;
     }
 
     public int getId() {

@@ -13,9 +13,8 @@ public class EventMessage {
     public double   endTs;
     public int      active;
 
-    public EventMessage(String event, int workerId, int requestId, int prioridade,
-                        String tipo, double tempoExecucao, double effectiveTime,
-                        double arrivalTs, double startTs, double endTs, int active) {
+    public EventMessage(String event, int workerId, int requestId, int prioridade, String tipo, double tempoExecucao,
+                double effectiveTime, double arrivalTs, double startTs, double endTs, int active) {
         this.event = event;
         this.workerId = workerId;
         this.requestId = requestId;

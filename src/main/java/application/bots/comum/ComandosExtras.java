@@ -30,12 +30,12 @@ public class ComandosExtras {
     );
 
     private final Map<String, BiFunction<String, String, String>> comandos = new LinkedHashMap<>();
-    private final Random rnd = new Random();
+    private final Random random = new Random();
     private final BiConsumer<String, String> notificador;
     private final ScheduledExecutorService agendador = Executors.newScheduledThreadPool(1, r -> {
-        Thread t = new Thread(r, "lembretes");
-        t.setDaemon(true);
-        return t;
+        Thread thread = new Thread(r, "lembretes");
+        thread.setDaemon(true);
+        return thread;
     });
 
     // --- ESTADO ---
@@ -49,7 +49,7 @@ public class ComandosExtras {
     public ComandosExtras(BiConsumer<String, String> notificador) {
         this.notificador = notificador;
         comandos.put("ajuda", (u, a) -> ajuda());
-        comandos.put("moeda", (u, a) -> rnd.nextBoolean() ? "Cara!" : "Coroa!");
+        comandos.put("moeda", (u, a) -> random.nextBoolean() ? "Cara!" : "Coroa!");
         comandos.put("sortear", (u, a) -> sortear(a));
         comandos.put("calc", (u, a) -> calcular(a));
         comandos.put("quiz", (u, a) -> quiz(u));
@@ -99,7 +99,7 @@ public class ComandosExtras {
             return "Uso: sortear a, b, c";
         }
         String[] itens = args.split("[,;]");
-        return "Sorteado: " + itens[rnd.nextInt(itens.length)].trim();
+        return "Sorteado: " + itens[random.nextInt(itens.length)].trim();
     }
 
     // --- CALC ---
@@ -113,7 +113,7 @@ public class ComandosExtras {
 
     // --- QUIZ ---
     private String quiz(String usuario) {
-        Pergunta p = PERGUNTAS.get(rnd.nextInt(PERGUNTAS.size()));
+        Pergunta p = PERGUNTAS.get(random.nextInt(PERGUNTAS.size()));
         quizPendente.put(usuario, p);
         StringBuilder sb = new StringBuilder(p.texto()).append('\n');
         for (int i = 0; i < p.opcoes().size(); i++) {

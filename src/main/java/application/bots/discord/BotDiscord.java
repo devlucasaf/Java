@@ -26,6 +26,7 @@ public class BotDiscord {
     public static void main(String[] args) {
         String token = System.getenv("DISCORD_BOT_TOKEN");
         BotDiscord discord = new BotDiscord(token);
+
         discord.registrarComando("ping", (u, a) -> "Pong!");
         discord.registrarComando("oi", (u, a) -> "Ola, " + u + "!");
         discord.registrarComando("dado", (u, a) -> {

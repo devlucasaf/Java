@@ -251,10 +251,10 @@ public class Main {
         System.out.println("3 - Cartão de débito");
         System.out.println("4 - Dinheiro");
         Pagamento pagamento = switch (lerInteiro("Opção: ", 1, 4)) {
-            case 1 -> new Pagamento.Pix(total, lerTexto("Chave PIX do hotel/pagador: "));
-            case 2 -> new Pagamento.Cartao(total, lerFinalCartao(), true, lerInteiro("Parcelas (1-12): ", 1, 12));
-            case 3 -> new Pagamento.Cartao(total, lerFinalCartao(), false, 1);
-            default -> new Pagamento.Dinheiro(total, lerDecimal("Valor recebido (R$): ", total, 1_000_000));
+            case 1 -> new Pix(total, lerTexto("Chave PIX do hotel/pagador: "));
+            case 2 -> new Cartao(total, lerFinalCartao(), true, lerInteiro("Parcelas (1-12): ", 1, 12));
+            case 3 -> new Cartao(total, lerFinalCartao(), false, 1);
+            default -> new Dinheiro(total, lerDecimal("Valor recebido (R$): ", total, 1_000_000));
         };
 
         Fatura fatura = hotel.fazerCheckOut(id, pagamento);

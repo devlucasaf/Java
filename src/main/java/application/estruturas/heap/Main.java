@@ -37,8 +37,8 @@ public class Main {
         fila.adicionar("Reunião de planejamento", 5);
         fila.adicionar("Atualizar documentação", 2);
         while (!fila.estaVazia()) {
-            FilaPrioridade.Tarefa t = fila.proxima();
-            System.out.printf("[prioridade %2d] %s%n", t.prioridade(), t.nome());
+            Tarefa tarefa = fila.proxima();
+            System.out.printf("[prioridade %2d] %s%n", tarefa.prioridade(), tarefa.nome());
         }
 
         System.out.println("\n=== Heapsort de 100.000 números aleatórios ===");

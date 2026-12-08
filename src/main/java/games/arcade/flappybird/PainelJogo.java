@@ -27,8 +27,6 @@ import java.util.Random;
 
 public class PainelJogo extends JPanel implements ActionListener {
 
-    private enum Estado { INICIO, JOGANDO, FIM_DE_JOGO }
-
     private final int               largura = 480;
     private final int               altura = 720;
     private final int               alturaChao = 100;
@@ -67,6 +65,7 @@ public class PainelJogo extends JPanel implements ActionListener {
                 }
             }
         });
+
         this.addMouseListener(new MouseAdapter() {
             @Override
             public void mousePressed(MouseEvent e) {
@@ -87,7 +86,6 @@ public class PainelJogo extends JPanel implements ActionListener {
     }
 
     // --- ESTADOS ---
-
     private void acionar() {
         switch (estado) {
             case INICIO -> {
@@ -126,7 +124,6 @@ public class PainelJogo extends JPanel implements ActionListener {
     }
 
     // --- ATUALIZAÇÃO ---
-
     @Override
     public void actionPerformed(ActionEvent e) {
         long agora = System.nanoTime();
@@ -202,7 +199,6 @@ public class PainelJogo extends JPanel implements ActionListener {
     }
 
     // --- RECORDE ---
-
     private int carregarRecorde() {
         try {
             if (Files.exists(arquivoRecorde)) {
@@ -258,6 +254,7 @@ public class PainelJogo extends JPanel implements ActionListener {
             int base = (int) (i * 240 - deslocamentoMorros);
             g2.fillOval(base, (int) chao - 90, 260, 180);
         }
+
         g2.setColor(new Color(90, 170, 90));
         for (int i = -1; i < largura / 120 + 2; i++) {
             int base = (int) (i * 120 - (deslocamentoMorros * 2) % 120);

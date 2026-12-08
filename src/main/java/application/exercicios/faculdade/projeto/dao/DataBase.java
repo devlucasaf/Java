@@ -7,9 +7,9 @@ import java.sql.Statement;
 
 public class DataBase {
 
-    private static final String URL      = "jdbc:mysql://localhost:3306/db_wixus";
-    private static final String USUARIO  = "root";
-    private static final String SENHA    = "ceub123456";
+    private static final String URL = "jdbc:mysql://localhost:3306/db_wixus";
+    private static final String USUARIO = "root";
+    private static final String SENHA = "ceub123456";
 
     private Connection conexao;
 

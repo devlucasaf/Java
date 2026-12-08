@@ -1,4 +1,4 @@
-package application.exercicios.faculdade.corridalebre;
+package application.exercicios.faculdade.paradigmas.corridalebre;
 
 public class ANSIConverter {
     public static final String RESET = "\u001B[0m";

@@ -6,12 +6,12 @@ import java.awt.Graphics2D;
 
 public class Cano {
 
-    public static final double  LARGURA = 80;
-    public static final double  ABERTURA = 170;
+    public static final double LARGURA = 80;
+    public static final double ABERTURA = 170;
 
-    private double              x;
-    private final double        centroAbertura;
-    private boolean             pontuado = false;
+    private double x;
+    private final double centroAbertura;
+    private boolean pontuado = false;
 
     public Cano(double x, double centroAbertura) {
         this.x = x;
@@ -48,7 +48,6 @@ public class Cano {
     }
 
     // --- DESENHO ---
-
     public void desenhar(Graphics2D g2, double chao) {
         desenharTubo(g2, 0, getTopoAbertura(), true);
         desenharTubo(g2, getBaseAbertura(), chao - getBaseAbertura(), false);

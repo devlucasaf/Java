@@ -68,37 +68,37 @@ public class BotDiscordGateway implements WebSocket.Listener {
         return null;
     }
 
-    private void tratar(WebSocket ws, JsonObject msg) {
-        if (msg.has("s") && !msg.get("s").isJsonNull()) {
-            sequencia = msg.get("s").getAsInt();
+    private void tratar(WebSocket webSocket, JsonObject mensagem) {
+        if (mensagem.has("s") && !mensagem.get("s").isJsonNull()) {
+            sequencia = mensagem.get("s").getAsInt();
         }
-        int op = msg.get("op").getAsInt();
+        int op = mensagem.get("op").getAsInt();
 
         switch (op) {
             case 10 -> {
-                long intervalo = msg.getAsJsonObject("d").get("heartbeat_interval").getAsLong();
+                long intervalo = mensagem.getAsJsonObject("d").get("heartbeat_interval").getAsLong();
                 if (batimento != null) {
                     batimento.cancel(false);
                 }
 
                 batimento = agendador.scheduleAtFixedRate(
-                        () -> ws.sendText("{\"op\":1,\"d\":" + sequencia + "}", true),
+                        () -> webSocket.sendText("{\"op\":1,\"d\":" + sequencia + "}", true),
                         intervalo,
                         intervalo,
                         TimeUnit.MILLISECONDS
                 );
-                ws.sendText("{\"op\":2,\"d\":{\"token\":\"" + token + "\",\"intents\":" + INTENTS
+                webSocket.sendText("{\"op\":2,\"d\":{\"token\":\"" + token + "\",\"intents\":" + INTENTS
                         + ",\"properties\":{\"os\":\"java\",\"browser\":\"java-http\",\"device\":\"java-http\"}}}", true);
             }
-            case 7, 9 -> ws.sendClose(1000, "reconectando");
+            case 7, 9 -> webSocket.sendClose(1000, "reconectando");
             case 0 -> {
-                String tipo = msg.get("t").getAsString();
+                String tipo = mensagem.get("t").getAsString();
                 if (tipo.equals("READY")) {
                     System.out.println("Bot Discord conectado.");
                 }
 
                 if (tipo.equals("MESSAGE_CREATE")) {
-                    mensagem(msg.getAsJsonObject("d"));
+                    mensagem(mensagem.getAsJsonObject("d"));
                 }
             }
             default -> { }

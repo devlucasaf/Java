@@ -27,13 +27,9 @@ public class AppButton {
     private Runnable    acaoUpdate;
     private Runnable    acaoDelete;
 
-    public AppButton(JFrame janela,
-                     Color roxoClaro, Color lilasMedio,
-                     JPanel frameSelecao, JPanel frameInsercao, JPanel frameCarrinho,
-                     ImageIcon imagemSelecao, ImageIcon imagemInsert,
-                     ImageIcon imagemUpdate, ImageIcon imagemDelete,
-                     Runnable acaoSelect, Runnable acaoInsert,
-                     Runnable acaoUpdate, Runnable acaoDelete) {
+    public AppButton(JFrame janela, Color roxoClaro, Color lilasMedio, JPanel frameSelecao, JPanel frameInsercao,
+             JPanel frameCarrinho, ImageIcon imagemSelecao, ImageIcon imagemInsert, ImageIcon imagemUpdate, ImageIcon imagemDelete,
+             Runnable acaoSelect, Runnable acaoInsert, Runnable acaoUpdate, Runnable acaoDelete) {
 
         this.janela         = janela;
         this.roxoClaro      = roxoClaro;
@@ -64,23 +60,20 @@ public class AppButton {
         System.out.println("Mostrar campos de usuário");
     }
 
-    private JButton criarBotao(Container container, String texto, int x, int y,
-                               ImageIcon icone, Runnable acao) {
-
+    private JButton criarBotao(Container container, String texto, int x, int y, ImageIcon icone, Runnable acao) {
         JButton botao = new JButton(texto, icone);
+
         botao.setBounds(x, y, 150, 90);
         botao.setBackground(roxoClaro);
         botao.setForeground(Cores.TEXTO);
         botao.setFocusPainted(false);
-
         botao.addActionListener(e -> acao.run());
-
         container.add(botao);
+
         return botao;
     }
 
     private void criarBotoesPrincipais() {
-
         janela.setLayout(null);
 
         criarBotao(janela.getContentPane(), "Select", 20, 120, imagemSelect, acaoSelect);
@@ -90,46 +83,38 @@ public class AppButton {
     }
 
     private void criarBotoesFrameSelecao() {
-
         frameSelecao.setLayout(null);
-
         frameSelecao.add(criarBotaoSimples("ID do Jogo", 20, 160, acaoSelect));
         frameSelecao.add(criarBotaoSimples("Nome", 150, 160, acaoSelect));
         frameSelecao.add(criarBotaoSimples("Gênero", 280, 160, acaoSelect));
         frameSelecao.add(criarBotaoSimples("Preço", 410, 160, acaoSelect));
         frameSelecao.add(criarBotaoSimples("Produtor", 540, 160, acaoSelect));
         frameSelecao.add(criarBotaoSimples("Idade", 670, 160, acaoSelect));
-
         frameSelecao.add(criarBotaoSimples("Nome Usuário", 20, 500, acaoSelect));
         frameSelecao.add(criarBotaoSimples("ID Usuário", 150, 500, acaoSelect));
     }
 
     private void criarBotoesCarrinho() {
-
         frameCarrinho.setLayout(null);
-
         frameCarrinho.add(criarBotaoSimples("Produtos", 150, 100, acaoSelect));
         frameCarrinho.add(criarBotaoSimples("Ver Carrinho", 20, 460, acaoSelect));
         frameCarrinho.add(criarBotaoSimples("Remover Produto", 240, 460, acaoSelect));
     }
 
     private void criarBotoesInsercao() {
-
         frameInsercao.setLayout(null);
-
         frameInsercao.add(criarBotaoSimples("Jogo", 520, 40, this::mostrarJogo));
         frameInsercao.add(criarBotaoSimples("Usuário", 640, 40, this::mostrarUsuario));
-
         frameInsercao.add(criarBotaoSimples("Inserir", 580, 500, this::mostrarJogo));
     }
 
     private JButton criarBotaoSimples(String texto, int x, int y, Runnable acao) {
         JButton botao = new JButton(texto);
+
         botao.setBounds(x, y, 120, 85);
         botao.setBackground(Cores.ROXO_ESCURO);
         botao.setForeground(Cores.TEXTO);
         botao.setFocusPainted(false);
-
         botao.addActionListener(e -> acao.run());
 
         return botao;

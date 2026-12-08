@@ -40,8 +40,7 @@ public enum Tetromino {
         {0, 0, 0}
     });
 
-    // --- TABELAS DE CHUTE SRS (y para baixo) ---
-    // Índice: rotacaoOrigem * 2 + (horário ? 0 : 1)
+    // --- TABELAS DE CHUTE SRS ---
     private static final int[][][] CHUTES_JLSTZ = {
         {{0, 0}, {-1, 0}, {-1, -1}, {0, 2}, {-1, 2}},
         {{0, 0}, {1, 0}, {1, -1}, {0, 2}, {1, 2}},
